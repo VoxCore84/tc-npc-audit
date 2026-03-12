@@ -1,5 +1,7 @@
 # tc-npc-audit
 
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue) ![License: MIT](https://img.shields.io/github/license/VoxCore84/tc-npc-audit) ![GitHub release](https://img.shields.io/github/v/release/VoxCore84/tc-npc-audit)
+
 NPC audit and validation toolkit for TrinityCore (WoW 12.x / Midnight).
 
 Cross-references game database against Wowhead data and LoreWalkerTDB to identify and fix:
